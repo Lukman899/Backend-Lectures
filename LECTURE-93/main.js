@@ -3,16 +3,16 @@ import { createRequire } from "node:module"
 
 const require = createRequire(import.meta.url)
 
-// ------------cjs module-----------
-const Product = require("./product.cjs");
-// const {createProduct , updateProduct} = require("./product")
-const {createUser,updateUser} = require("./user.cjs")
+// ------------CJS module-----------
+// const Product = require("./product.cjs");
+// // const {createProduct , updateProduct} = require("./product")
+// const {createUser,updateUser} = require("./user.cjs")
 
-Product.createProduct()
-Product.updateProduct()
+// Product.createProduct()
+// Product.updateProduct()
 
 
-// ----------es module----------------
+// ----------ES module----------------
 
 import chat, { deleteChat, readMsg } from "./chat.js";
 
