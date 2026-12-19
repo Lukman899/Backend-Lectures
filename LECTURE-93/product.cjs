@@ -1,13 +1,12 @@
-function createProduct() {
-    console.log("Create Product");
+function createProduct(){
+    console.log("Create product");
 }
 
-function updateProduct() {
-    console.log("update Product");
+function updateProduct(){
+    console.log("update product");
 }
 
 module.exports = {
-    createProduct,
+    createProduct, 
     updateProduct
-
 }

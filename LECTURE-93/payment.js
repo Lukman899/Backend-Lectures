@@ -1,1 +1,1 @@
-function buyProduct() { }
+function buyProduct() {}

@@ -1,10 +1,7 @@
-// function createUser() {
 
-// }
+// function createUser(){}
+function updateUser(){}
 
-// function updateUser() {
+exports.createUser = () => {}
 
-// }
-
-exports.createUser = () => { }
-exports.updateUser = () => { }
+exports.updateUser = () => {}

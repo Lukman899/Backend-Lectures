@@ -1,157 +1,134 @@
-// const fs = require("node:fs"); // commonJS way to load module in a file
-const fsp = require("node:fs/promises"); // only promise based {We Will Use This Mostly}
+const fs = require("node:fs"); // CommonJS tarika to load module in a file
+const fsP = require("node:fs/promises"); // only promise based
 const path = require("node:path");
-const os = require("node:os")
-
-
-// Synchronous {1 kaam khatm hoga tab hi dusra shuru} (We Will Not Use This)
+const os = require("node:os");
 
 // console.log("1");
 
-// fs.writeFileSync("hello.txt", "Hii! I am Synchronous");
-// console.log("Data Write Hogaya");
-// console.log("2");
+// synchronous
 
+// fs.writeFileSync("hello.txt", "Hello, I am Nishant.");
+// console.log("data write ho gaya");
 
-// Callback Based Asynchronous {jab tak 1 kaam processing hai tab tak dusra kaam karega}
+//callback-based asynchronous
 
-// console.log("1");/
-// fs.writeFile("hello.txt", "Hii! I am Callback Based Asynchronous", (err) => {
+// fs.writeFile(
+//   "hello.txt", "Hi",
+//   (err) => {
 //     if (err) {
-//         console.log("Bhaiya Error Aagaya");
-//     } else {
-//         console.log("Data Write Hogaya");
+//       console.log("Bhai error aa gayo");
 //     }
-// });
-// console.log("2");
+//     console.log("data write ho gaya");
+//   },
+// );
 
+// promise based asynchronous
 
-// Promise Based Asynchronous
+async function writeFile(data = "Hii This is from promise based fs") {
+  try {
+    await fsP.writeFile("hello.txt", data);
+    console.log("data write ho gaya");
+  } catch (error) {
+    console.log(error.message);
+  }
+}
 
-// console.log("1");
+// writeFile(`Hi, Kya hal
+//   chal hai dosto
+//   badiya`);
 
-// (async function WriteFile() {
-//     try {
-//         await fsp.writeFile("hello.txt", "Hii! I Am Promise Based Asynchronous");
-//         console.log("Data Write Hogaya");
-//     } catch (error) {
-//         console.log(error.message);
-//     }
-// })();
-// {IIFE} {in IIFE, No need to call fun, it immediately calls fun after completion of fun (Function Work)()} [IMMEDIATELY INVOKED FUNCTION EXPRESSION]
-
-
-// (async function readFile() {
-//     try {
-//         const data = await fsp.readFile("hello.txt", "utf8");
-//         console.log(data);
-//     } catch (error) {
-//         console.log(error.message);
-//     }
-// })()
-// {IIFE}
+async function readFile(params) {
+  try {
+    const data = await fsP.readFile("hello.txt", "utf8");
+    console.log(data);
+  } catch (error) {
+    console.log(error.message);
+  }
+}
 // readFile();
+// console.log("2");
 
 let student = {
-    Name: "Lukman",
-    Gender: "Male",
-    Age: 16,
+  name: "Dhruv",
+  age: 19,
+  gender: "male",
+};
+
+async function writeJson() {
+  try {
+    await fsP.writeFile("students.json", JSON.stringify(student, null, 2));
+  } catch (error) {
+    console.log(error.message);
+  }
 }
 
-async function writeJSON() {
-    try {
-        await fsp.writeFile("students.json", JSON.stringify(student, null, 2))
-    } catch (error) {
-        console.log(error.message);
-    }
-}
-// writeJSON()
+// writeJson();
 
-
-async function readJSON() {
-    try {
-        const data = await fsp.readFile("students.json", "utf-8")
-        console.log(JSON.parse(data));
-    } catch (error) {
-        console.log(error.message);
-    }
+async function readJson() {
+  try {
+    const data = await fsP.readFile("students.json", "utf8");
+    console.log(JSON.parse(data));
+  } catch (error) {
+    console.log(error.message);
+  }
 }
 
-// readJSON()
-
+// readJson()
 
 async function append() {
-    try {
-        const data = await fsp.appendFile("hello.txt", "Hello Ji\n")
-    } catch (error) {
-        console.log(error.message);
-    }
+  try {
+    // await fsP.appendFile("students.json", JSON.stringify(student, null, 2));
+    await fsP.appendFile("hello.txt", "Hello ji\n");
+  } catch (error) {
+    console.log(error.message);
+  }
 }
 
-// append()
-
+// append();
 
 async function deleteFile(path) {
-    try {
-        await fsp.unlink(path)
-    } catch (error) {
-        console.log(error.message);
-    }
+  try {
+    await fsP.unlink(path);
+  } catch (error) {
+    console.log(error.message);
+  }
 }
 
 // deleteFile("students.json")
 
-async function createFolder() {
-    try {
-        // await fsp.mkdir("media/photos/2026",{
-        //     recursive : true
-        // });
-        await fsp.writeFile("media/photos/2026/img.png", "photo", {
-            recursive: true
-        });
-    } catch (error) {
-        console.log(error.message);
-    }
+async function createFolder(params) {
+  try {
+    await fsP.mkdir("media/photo/2026", {
+      recursive: true,
+    });
+    // await fsP.writeFile("media/photo/2026/img.png" , "photo");
+  } catch (error) {
+    console.log(error.message);
+  }
 }
 
-// createFolder()
+// createFolder();
 
 async function readFolder() {
-    try {
-        const data = await fsp.readdir(__dirname,
-            {
-                recursive: true
-            }
-        );
-        console.log(data);
-    } catch (error) {
-        console.log(error.message);
-    }
+  try {
+    const data = await fsP.readdir(
+      ".",
+      // { recursive: true },
+    );
+    console.log(data);
+  } catch (error) {
+    console.log(error.message);
+  }
 }
 
-// readFolder()
+// readFolder();
 
-async function renameFolder() {
-    try {
-        const data = await fsp.rename("helloJi.txt", "hello.txt",
-            {
-                recursive: true
-            }
-        );
-        console.log(data);
-    } catch (error) {
-        console.log(error.message);
-    }
-}
-// renameFolder()
-
-
-// console.log(__dirname);
+// console.log(__dirname)
 // console.log(__filename);
 
 async function readUsers(params) {
   try {
-    const data = await fsp.readFile(path.join("data", "users.json"), "utf8");
+    const data = await fsP.readFile(path.join("data", "users.json"), "utf8");
     console.log(data);
   } catch (error) {
     console.log(error.message);
@@ -161,22 +138,24 @@ async function readUsers(params) {
 // readUsers();
 
 // console.log(path.join("data", "users.json"));
+// data/users.json
+
 // console.log(path.resolve("data", "users.json"));
+// /Users/nishantsaini/Desktop/Web dev earners/Backend/lecture 93 - Node.js Core Modules & Module System (CommonJS vs ES Modules)/data/users.json
 
-// console.log(path.basename("media/photos/2026/img.png"));
-// console.log(path.extname("media/photos/2026/img.png"));
+// console.log(path.basename("media/photo/2026"));
+
+// console.log(path.extname("media/photo/2026/img.png"));
 // console.log(path.isAbsolute(__dirname));
-// console.log(path.parse("media/photos/2026/img.png"));
+// console.log(path.parse("media/photo/2026/img.png"))
 
 
-// console.log(os.arch());
-// console.log(os.availableParallelism());
-// console.log(os.cpus().length);
-// console.log(os.version());
-// console.log(os.userInfo());
-// console.log(os.machine());
-// console.log(os.uptime());
-// console.log(os.platform());
-// console.log(os.totalmem());
-// console.log(os.freemem());
+console.log(os.arch());
+console.log(os.availableParallelism());
+console.log(os.cpus().length);
+console.log(os.machine());
+console.log(os.uptime());
+console.log(os.platform());
+console.log(os.totalmem());
+console.log(os.freemem());
 console.log(os.release());

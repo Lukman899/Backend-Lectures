@@ -1,3 +1,1 @@
-function sendEmail() {
-
-}
+function sendEmail(){}
