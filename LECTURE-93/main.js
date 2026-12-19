@@ -14,9 +14,9 @@ Product.updateProduct()
 
 // ----------es module----------------
 
-import Lukman, { deleteChat, readMsg } from "./chat.js";
+import chat, { deleteChat, readMsg } from "./chat.mjs";
 
-Lukman.chat();
+nishant.chat();
 
 // console.log(__dirname);
 // console.log(__filename);
