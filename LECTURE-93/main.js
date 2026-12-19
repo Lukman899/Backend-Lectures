@@ -14,7 +14,7 @@ Product.updateProduct()
 
 // ----------es module----------------
 
-import chat, { deleteChat, readMsg } from "./chat.mjs";
+import chat, { deleteChat, readMsg } from "./chat.js";
 
 nishant.chat();
 
