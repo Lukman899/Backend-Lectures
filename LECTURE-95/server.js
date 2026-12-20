@@ -19,12 +19,19 @@ const server = http.createServer((req, res) => {
     // res.end("Hello, This Is Response")
     // console.log("request has arrived");
     let url = req.url;
+    let method = req.method;
     if (url === "/") {
         res.end("Welcome To The E-Commerce Website");
     }
-    else if (url === "/shoes") {
+    else if (url === "/shoes" && method === "GET") {
         res.setHeader("Content-type", "application/json")
         res.end(JSON.stringify(Shoes));
+    }
+    else if (url === "/shoes" && method === "POST") {
+        req.on("data", (chunks) => {
+            Shoes.push(JSON.parse(chunks.toString()))
+        })
+        res.end("shoes added" );
     }
     else if (url === "/phones") {
         res.setHeader("Content-type", "application/json")
