@@ -1,0 +1,252 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Sharma",
+    "age": 18
+  },
+  {
+    "id": 2,
+    "name": "Vivaan Patel",
+    "age": 20
+  },
+  {
+    "id": 3,
+    "name": "Aditya Verma",
+    "age": 19
+  },
+  {
+    "id": 4,
+    "name": "Arjun Mehta",
+    "age": 21
+  },
+  {
+    "id": 5,
+    "name": "Reyansh Shah",
+    "age": 18
+  },
+  {
+    "id": 6,
+    "name": "Krishna Joshi",
+    "age": 22
+  },
+  {
+    "id": 7,
+    "name": "Ishaan Gupta",
+    "age": 20
+  },
+  {
+    "id": 8,
+    "name": "Kabir Singh",
+    "age": 19
+  },
+  {
+    "id": 9,
+    "name": "Rohan Desai",
+    "age": 23
+  },
+  {
+    "id": 10,
+    "name": "Dhruv Mishra",
+    "age": 18
+  },
+  {
+    "id": 11,
+    "name": "Ananya Patel",
+    "age": 19
+  },
+  {
+    "id": 12,
+    "name": "Diya Shah",
+    "age": 20
+  },
+  {
+    "id": 13,
+    "name": "Aadhya Mehta",
+    "age": 18
+  },
+  {
+    "id": 14,
+    "name": "Saanvi Sharma",
+    "age": 21
+  },
+  {
+    "id": 15,
+    "name": "Myra Joshi",
+    "age": 19
+  },
+  {
+    "id": 16,
+    "name": "Kiara Verma",
+    "age": 22
+  },
+  {
+    "id": 17,
+    "name": "Ira Gupta",
+    "age": 20
+  },
+  {
+    "id": 18,
+    "name": "Riya Singh",
+    "age": 18
+  },
+  {
+    "id": 19,
+    "name": "Avni Desai",
+    "age": 23
+  },
+  {
+    "id": 20,
+    "name": "Pari Mishra",
+    "age": 19
+  },
+  {
+    "id": 21,
+    "name": "Dev Patel",
+    "age": 21
+  },
+  {
+    "id": 22,
+    "name": "Yash Sharma",
+    "age": 20
+  },
+  {
+    "id": 23,
+    "name": "Manav Shah",
+    "age": 18
+  },
+  {
+    "id": 24,
+    "name": "Harsh Mehta",
+    "age": 22
+  },
+  {
+    "id": 25,
+    "name": "Kunal Joshi",
+    "age": 19
+  },
+  {
+    "id": 26,
+    "name": "Nisha Verma",
+    "age": 21
+  },
+  {
+    "id": 27,
+    "name": "Pooja Gupta",
+    "age": 20
+  },
+  {
+    "id": 28,
+    "name": "Sneha Singh",
+    "age": 18
+  },
+  {
+    "id": 29,
+    "name": "Meera Desai",
+    "age": 22
+  },
+  {
+    "id": 30,
+    "name": "Tanya Mishra",
+    "age": 19
+  },
+  {
+    "id": 31,
+    "name": "Rahul Patel",
+    "age": 23
+  },
+  {
+    "id": 32,
+    "name": "Amit Sharma",
+    "age": 20
+  },
+  {
+    "id": 33,
+    "name": "Nikhil Shah",
+    "age": 18
+  },
+  {
+    "id": 34,
+    "name": "Sahil Mehta",
+    "age": 21
+  },
+  {
+    "id": 35,
+    "name": "Varun Joshi",
+    "age": 19
+  },
+  {
+    "id": 36,
+    "name": "Simran Verma",
+    "age": 22
+  },
+  {
+    "id": 37,
+    "name": "Kavya Gupta",
+    "age": 20
+  },
+  {
+    "id": 38,
+    "name": "Muskan Singh",
+    "age": 18
+  },
+  {
+    "id": 39,
+    "name": "Ishita Desai",
+    "age": 23
+  },
+  {
+    "id": 40,
+    "name": "Neha Mishra",
+    "age": 19
+  },
+  {
+    "id": 41,
+    "name": "Rudra Patel",
+    "age": 21
+  },
+  {
+    "id": 42,
+    "name": "Atharv Sharma",
+    "age": 20
+  },
+  {
+    "id": 43,
+    "name": "Om Shah",
+    "age": 18
+  },
+  {
+    "id": 44,
+    "name": "Parth Mehta",
+    "age": 22
+  },
+  {
+    "id": 45,
+    "name": "Jay Joshi",
+    "age": 19
+  },
+  {
+    "id": 46,
+    "name": "Aarohi Verma",
+    "age": 21
+  },
+  {
+    "id": 47,
+    "name": "Mahi Gupta",
+    "age": 20
+  },
+  {
+    "id": 48,
+    "name": "Anvi Singh",
+    "age": 18
+  },
+  {
+    "id": 49,
+    "name": "Shreya Desai",
+    "age": 23
+  },
+  {
+    "id": 50,
+    "name": "Tanvi Mishra",
+    "age": 19
+  }
+]

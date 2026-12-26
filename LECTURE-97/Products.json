@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "category": "Electronics",
+    "name": "Wireless Bluetooth Headphones",
+    "price": 2499,
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "category": "Electronics",
+    "name": "Smart Watch Series 5",
+    "price": 3999,
+    "rating": 4.3
+  },
+  {
+    "id": 3,
+    "category": "Electronics",
+    "name": "USB-C Fast Charger",
+    "price": 799,
+    "rating": 4.2
+  },
+  {
+    "id": 4,
+    "category": "Electronics",
+    "name": "Wireless Gaming Mouse",
+    "price": 1499,
+    "rating": 4.6
+  },
+  {
+    "id": 5,
+    "category": "Electronics",
+    "name": "Mechanical Gaming Keyboard",
+    "price": 3299,
+    "rating": 4.7
+  },
+  {
+    "id": 6,
+    "category": "Electronics",
+    "name": "Portable Bluetooth Speaker",
+    "price": 1899,
+    "rating": 4.4
+  },
+  {
+    "id": 7,
+    "category": "Electronics",
+    "name": "1080p HD Webcam",
+    "price": 2199,
+    "rating": 4.1
+  },
+  {
+    "id": 8,
+    "category": "Electronics",
+    "name": "Power Bank 20000mAh",
+    "price": 1799,
+    "rating": 4.5
+  },
+  {
+    "id": 9,
+    "category": "Electronics",
+    "name": "Wireless Earbuds Pro",
+    "price": 2999,
+    "rating": 4.6
+  },
+  {
+    "id": 10,
+    "category": "Electronics",
+    "name": "4K Smart LED Monitor",
+    "price": 18999,
+    "rating": 4.8
+  },
+  {
+    "id": 11,
+    "category": "Fashion",
+    "name": "Classic Cotton T-Shirt",
+    "price": 499,
+    "rating": 4.2
+  },
+  {
+    "id": 12,
+    "category": "Fashion",
+    "name": "Slim Fit Denim Jeans",
+    "price": 1299,
+    "rating": 4.4
+  },
+  {
+    "id": 13,
+    "category": "Fashion",
+    "name": "Casual Running Shoes",
+    "price": 2499,
+    "rating": 4.5
+  },
+  {
+    "id": 14,
+    "category": "Fashion",
+    "name": "Leather Wallet",
+    "price": 899,
+    "rating": 4.3
+  },
+  {
+    "id": 15,
+    "category": "Fashion",
+    "name": "Premium Analog Watch",
+    "price": 3499,
+    "rating": 4.6
+  },
+  {
+    "id": 16,
+    "category": "Fashion",
+    "name": "Oversized Hoodie",
+    "price": 1599,
+    "rating": 4.4
+  },
+  {
+    "id": 17,
+    "category": "Fashion",
+    "name": "Canvas Backpack",
+    "price": 1199,
+    "rating": 4.1
+  },
+  {
+    "id": 18,
+    "category": "Fashion",
+    "name": "Polarized Sunglasses",
+    "price": 999,
+    "rating": 4.3
+  },
+  {
+    "id": 19,
+    "category": "Fashion",
+    "name": "Formal Leather Belt",
+    "price": 699,
+    "rating": 4.0
+  },
+  {
+    "id": 20,
+    "category": "Fashion",
+    "name": "Winter Woolen Jacket",
+    "price": 2799,
+    "rating": 4.7
+  },
+  {
+    "id": 21,
+    "category": "Home & Kitchen",
+    "name": "Stainless Steel Water Bottle",
+    "price": 599,
+    "rating": 4.5
+  },
+  {
+    "id": 22,
+    "category": "Home & Kitchen",
+    "name": "Ceramic Coffee Mug Set",
+    "price": 799,
+    "rating": 4.3
+  },
+  {
+    "id": 23,
+    "category": "Home & Kitchen",
+    "name": "Non-Stick Cookware Set",
+    "price": 2499,
+    "rating": 4.6
+  },
+  {
+    "id": 24,
+    "category": "Home & Kitchen",
+    "name": "Electric Kettle",
+    "price": 1299,
+    "rating": 4.4
+  },
+  {
+    "id": 25,
+    "category": "Home & Kitchen",
+    "name": "Digital Kitchen Weighing Scale",
+    "price": 899,
+    "rating": 4.2
+  },
+  {
+    "id": 26,
+    "category": "Home & Kitchen",
+    "name": "Memory Foam Pillow",
+    "price": 1199,
+    "rating": 4.5
+  },
+  {
+    "id": 27,
+    "category": "Home & Kitchen",
+    "name": "LED Table Lamp",
+    "price": 999,
+    "rating": 4.1
+  },
+  {
+    "id": 28,
+    "category": "Home & Kitchen",
+    "name": "Cotton Bedsheet Set",
+    "price": 1499,
+    "rating": 4.4
+  },
+  {
+    "id": 29,
+    "category": "Home & Kitchen",
+    "name": "Wall Clock Modern Design",
+    "price": 699,
+    "rating": 4.0
+  },
+  {
+    "id": 30,
+    "category": "Home & Kitchen",
+    "name": "Vacuum Storage Containers",
+    "price": 1099,
+    "rating": 4.3
+  },
+  {
+    "id": 31,
+    "category": "Beauty",
+    "name": "Hydrating Face Moisturizer",
+    "price": 499,
+    "rating": 4.5
+  },
+  {
+    "id": 32,
+    "category": "Beauty",
+    "name": "Vitamin C Face Serum",
+    "price": 699,
+    "rating": 4.6
+  },
+  {
+    "id": 33,
+    "category": "Beauty",
+    "name": "Gentle Face Cleanser",
+    "price": 349,
+    "rating": 4.3
+  },
+  {
+    "id": 34,
+    "category": "Beauty",
+    "name": "Matte Lipstick",
+    "price": 599,
+    "rating": 4.2
+  },
+  {
+    "id": 35,
+    "category": "Beauty",
+    "name": "Waterproof Mascara",
+    "price": 449,
+    "rating": 4.4
+  },
+  {
+    "id": 36,
+    "category": "Beauty",
+    "name": "Sunscreen SPF 50",
+    "price": 399,
+    "rating": 4.7
+  },
+  {
+    "id": 37,
+    "category": "Beauty",
+    "name": "Aloe Vera Face Gel",
+    "price": 299,
+    "rating": 4.1
+  },
+  {
+    "id": 38,
+    "category": "Beauty",
+    "name": "Luxury Perfume",
+    "price": 1999,
+    "rating": 4.5
+  },
+  {
+    "id": 39,
+    "category": "Beauty",
+    "name": "Hair Repair Shampoo",
+    "price": 449,
+    "rating": 4.2
+  },
+  {
+    "id": 40,
+    "category": "Beauty",
+    "name": "Body Lotion",
+    "price": 549,
+    "rating": 4.3
+  },
+  {
+    "id": 41,
+    "category": "Sports",
+    "name": "Adjustable Dumbbell Set",
+    "price": 4999,
+    "rating": 4.7
+  },
+  {
+    "id": 42,
+    "category": "Sports",
+    "name": "Yoga Mat Premium",
+    "price": 899,
+    "rating": 4.5
+  },
+  {
+    "id": 43,
+    "category": "Sports",
+    "name": "Football Size 5",
+    "price": 799,
+    "rating": 4.4
+  },
+  {
+    "id": 44,
+    "category": "Sports",
+    "name": "Cricket Bat English Willow",
+    "price": 3499,
+    "rating": 4.6
+  },
+  {
+    "id": 45,
+    "category": "Sports",
+    "name": "Resistance Bands Set",
+    "price": 499,
+    "rating": 4.2
+  },
+  {
+    "id": 46,
+    "category": "Sports",
+    "name": "Skipping Rope",
+    "price": 299,
+    "rating": 4.1
+  },
+  {
+    "id": 47,
+    "category": "Sports",
+    "name": "Gym Training Gloves",
+    "price": 599,
+    "rating": 4.3
+  },
+  {
+    "id": 48,
+    "category": "Sports",
+    "name": "Badminton Racket",
+    "price": 1299,
+    "rating": 4.5
+  },
+  {
+    "id": 49,
+    "category": "Sports",
+    "name": "Trekking Backpack 40L",
+    "price": 2799,
+    "rating": 4.4
+  },
+  {
+    "id": 50,
+    "category": "Sports",
+    "name": "Stainless Steel Gym Shaker",
+    "price": 399,
+    "rating": 4.0
+  }
+]
